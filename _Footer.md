@@ -27,10 +27,11 @@ INICIO DEL PROGRAMA
 
 
 
->> Seguidamente nos imprime los datos de todas las fuentes por pantalla, además de todas las opciones a elegir:
+>> Seguidamente nos imprime los datos de todas las fuentes por pantalla, además del menú de opciones a elegir:
 
 
 ![Captura de pantalla 2023-05-15 212227](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/1bb4d64f-c958-442d-93eb-d454f280fd03)
+
 
 
 
