@@ -33,6 +33,24 @@ INICIO DEL PROGRAMA
 ![Captura de pantalla 2023-05-15 212227](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/1bb4d64f-c958-442d-93eb-d454f280fd03)
 
 
+![Captura de pantalla 2023-05-15 212338](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/e709de87-0af2-4378-9fab-d088d8477b70)
+
+
+![Captura de pantalla 2023-05-15 212424](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/87e8b823-1207-4e6b-a039-13dbfc21dd2a)
+
+![Captura de pantalla 2023-05-15 212511](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/6a9f57fe-95ac-463d-8a39-e293f27347b1)
+
+![Captura de pantalla 2023-05-15 212554](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/228cbfa5-b3a1-4a6c-bf90-0796dbdc15c8)
+
+![Captura de pantalla 2023-05-15 212635](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/5fc06dc6-8691-4b9e-953e-000dc8b973de)
+
+![Captura de pantalla 2023-05-15 213326](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/84ef4bfa-1837-45a7-925e-fad578702dd4)
+
+
+
+
+
+
 
 
 
