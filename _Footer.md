@@ -21,6 +21,11 @@ INICIO DEL PROGRAMA
 
 ![Captura de pantalla 2023-05-15 212252](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/9c45fcf6-2398-43ed-b393-3f2276aef93f)
 
+>> Si se introduce mal el nombre del fichero, no deja continuar e imprime el siguiente mensaje:
+
+![Captura de pantalla 2023-05-15 213149](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/f1955d93-436b-44ef-a2c6-92ed54d39314)
+
+
 
 >> Seguidamente nos imprime los datos de todas las fuentes por pantalla, además de todas las opciones a elegir:
 
