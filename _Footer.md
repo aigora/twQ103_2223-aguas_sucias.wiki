@@ -10,11 +10,23 @@ Diagrama de flujo: Breve esquema que ayuda a comprender el funcionamiento del tr
 
 INICIO DEL PROGRAMA
 
+>> En el inicio del programa se imprime por pantalla el título del trabajo (MEDIO AMBIENTE) que se va desplazando hasta la mitad de la pantalla: 
+
+
 ![Captura de pantalla 2023-05-15 212149](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/7b816646-c954-4acf-bfdf-cc50b4418138)
+
+
+>> Una vez el título ha llegado a la mitad de la pantalla directamente se emite el mensaje que vemos a continuación, para ingresar el nombre del archivo del cual queremos obtener la información:
+
 
 ![Captura de pantalla 2023-05-15 212252](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/9c45fcf6-2398-43ed-b393-3f2276aef93f)
 
+
+>> Seguidamente nos imprime los datos de todas las fuentes por pantalla, además de todas las opciones a elegir:
+
+
 ![Captura de pantalla 2023-05-15 212227](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/1bb4d64f-c958-442d-93eb-d454f280fd03)
+
 
 
 
