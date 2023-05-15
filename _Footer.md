@@ -10,6 +10,8 @@ Diagrama de flujo: Breve esquema que ayuda a comprender el funcionamiento del tr
 
 INICIO DEL PROGRAMA
 
+![Captura de pantalla 2023-05-15 212149](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/7b816646-c954-4acf-bfdf-cc50b4418138)
+
 
 
 
