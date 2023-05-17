@@ -36,6 +36,8 @@ __INICIO DEL PROGRAMA__
 >> Si al introducir el numero de la opción es uno que no aparece, el programa nos mostrará otra vez el menú de opciones.
 Así sucesivamente hasta introducir un número correcto entre el 1 y el 5:
 
+![Captura de pantalla 2023-05-17 124621](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/4d24a7ed-5209-4400-83be-38ca80f1b284)
+
 
 
 
