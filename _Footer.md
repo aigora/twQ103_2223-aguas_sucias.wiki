@@ -68,7 +68,7 @@ __MENU OPCION 3:__
 
 ![Captura de pantalla 2023-05-17 122457](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/359814c3-cf8c-4a42-8095-7f297b71c302)
 
-![Captura de pantalla 2023-05-17 122526](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/227832b9-3889-4bae-bcd5-26da714fd698)ç
+![Captura de pantalla 2023-05-17 122526](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/227832b9-3889-4bae-bcd5-26da714fd698)
 
 __MENU OPCION 4:__
 
