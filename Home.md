@@ -6,7 +6,8 @@
 
 Diagrama de flujo: Breve esquema que ayuda a comprender el funcionamiento del trabajo
 
-(imagen)
+![Captura de pantalla 2023-05-20 221630](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/d1b684be-2e54-449c-80ae-b963de50bf31)
+
 
 [****INICIO DEL PROGRAMA:****](https://github.com/aigora/twQ103_2223-aguas_sucias/wiki.git)
 
