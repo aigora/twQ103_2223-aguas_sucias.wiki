@@ -8,7 +8,7 @@ Diagrama de flujo: Breve esquema que ayuda a comprender el funcionamiento del tr
 
 (imagen)
 
-__INICIO DEL PROGRAMA__
+[__INICIO DEL PROGRAMA:__](https://github.com/aigora/twQ103_2223-aguas_sucias/wiki)
 
 >> En el inicio del programa se imprime por pantalla el título del trabajo (MEDIO AMBIENTE) que se va desplazando hasta la mitad de la pantalla: 
 
@@ -42,18 +42,15 @@ Así sucesivamente hasta introducir un número correcto entre el 1 y el 5:
 
 
 
-
-
-__MENU OPCION 1:__
-
+[_MENÚ OPCIÓN 1:_]((https://github.com/aigora/twQ103_2223-aguas_sucias/wiki))
 
 >> Al elegir la opción número 1, podemos escoger que operación estadística realizar en base a un parámetro (ph, conductividad, turbidez o coliformes), ya sea la media, la desviación típica ,la varianza e incluso si el usuario se ha equivocado al elegir la opción puede retroceder y escoger otra pulsando 9.
 
 
 ![Captura de pantalla 2023-05-15 212338](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/e709de87-0af2-4378-9fab-d088d8477b70)
 
+[_MENÚ OPCIÓN 2:_]((https://github.com/aigora/twQ103_2223-aguas_sucias/wiki))
 
-__MENU OPCION 2:__
 
 >> En esta opción podemos saber información sobre el agua, ya sea la temperatura (caliente o fría, dependiendo de su turbidez) o la potabilidad. 
 
@@ -62,7 +59,8 @@ __MENU OPCION 2:__
 ![Captura de pantalla 2023-05-17 121452](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/bb07eacb-585a-4a07-b854-c58a1d9a600a)
 ![Captura de pantalla 2023-05-17 121522](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/d38d9157-2247-416e-94ab-37f436330cd4)
 
-__MENU OPCION 3:__
+
+[_MENÚ OPCIÓN 3:_]((https://github.com/aigora/twQ103_2223-aguas_sucias/wiki))
 
 >> La siguiente opción nos muestra por pantalla el mayor ph o conductividad de las fuentes.
 
@@ -72,7 +70,9 @@ __MENU OPCION 3:__
 
 ![Captura de pantalla 2023-05-17 122526](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/227832b9-3889-4bae-bcd5-26da714fd698)
 
-__MENU OPCION 4:__
+
+
+[_MENÚ OPCIÓN 4:_]((https://github.com/aigora/twQ103_2223-aguas_sucias/wiki))
 
 >> En esta opción podemos ver un gráfico de asteriscos con los distintos datos de las fuentes.
  En el caso del ph dependiendo del decimal, te redondea y te dibuja el número de asteriscos correspondiente (por ejemplo si el ph fuera 7.5, te dibujaría 8 asteriscos).
@@ -84,7 +84,8 @@ En el caso de la conductividad, al ser valores muy grandes, divide cada valor en
 
 ![Captura de pantalla 2023-05-15 212635](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/5fc06dc6-8691-4b9e-953e-000dc8b973de)
 
-__MENU OPCION 5:__
+
+[_MENÚ OPCIÓN 5:_]((https://github.com/aigora/twQ103_2223-aguas_sucias/wiki))
 
 >> Esta última opción nos sirve para salir del programa.
 
