@@ -8,7 +8,7 @@ Diagrama de flujo: Breve esquema que ayuda a comprender el funcionamiento del tr
 
 (imagen)
 
-[__INICIO DEL PROGRAMA:__](https://github.com/aigora/twQ103_2223-aguas_sucias/wiki)
+[INICIO DEL PROGRAMA:](https://github.com/aigora/twQ103_2223-aguas_sucias/wiki)
 
 >> En el inicio del programa se imprime por pantalla el título del trabajo (MEDIO AMBIENTE) que se va desplazando hasta la mitad de la pantalla: 
 
