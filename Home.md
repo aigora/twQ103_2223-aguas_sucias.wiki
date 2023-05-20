@@ -6,7 +6,8 @@
 
 Diagrama de flujo: Breve esquema que ayuda a comprender el funcionamiento del trabajo
 
-![Captura de pantalla 2023-05-20 221630](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/d1b684be-2e54-449c-80ae-b963de50bf31)
+![Diagrama de flujo](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/f70a96ab-8ff6-4728-ac6c-b7ffca1903cc)
+
 
 
 [****INICIO DEL PROGRAMA:****](https://github.com/aigora/twQ103_2223-aguas_sucias/wiki.git)
@@ -30,14 +31,15 @@ Diagrama de flujo: Breve esquema que ayuda a comprender el funcionamiento del tr
 
 >> Seguidamente nos imprime los datos de todas las fuentes por pantalla, además del menú de opciones a elegir:
 
+![Captura de pantalla 2023-05-21 000811](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/6f9d8ec6-d602-42ed-920c-d801773a1448)
 
-![Captura de pantalla 2023-05-15 212227](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/1bb4d64f-c958-442d-93eb-d454f280fd03)
+
 
 
 >> Si al introducir el numero de la opción es uno que no aparece, el programa nos mostrará otra vez el menú de opciones.
-Así sucesivamente hasta introducir un número correcto entre el 1 y el 5:
+Así sucesivamente hasta introducir un número correcto entre el 1 y el 6:
 
-![Captura de pantalla 2023-05-17 124621](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/4d24a7ed-5209-4400-83be-38ca80f1b284)
+![Captura de pantalla 2023-05-21 001835](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/9424b736-2ed6-44f0-85ae-f8d60014b540)
 
 
 
@@ -58,7 +60,7 @@ Así sucesivamente hasta introducir un número correcto entre el 1 y el 5:
 ![Captura de pantalla 2023-05-15 212424](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/87e8b823-1207-4e6b-a039-13dbfc21dd2a)
 
 ![Captura de pantalla 2023-05-17 121452](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/bb07eacb-585a-4a07-b854-c58a1d9a600a)
-![Captura de pantalla 2023-05-17 121522](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/d38d9157-2247-416e-94ab-37f436330cd4)
+![Captura de pantalla 2023-05-21 001923](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/89e43d35-0453-483a-9eae-309174adfcf9)
 
 
 [****MENÚ OPCIÓN 3:****]((https://github.com/aigora/twQ103_2223-aguas_sucias/wiki.git))
@@ -67,11 +69,6 @@ Así sucesivamente hasta introducir un número correcto entre el 1 y el 5:
 
 ![Captura de pantalla 2023-05-15 212511](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/6a9f57fe-95ac-463d-8a39-e293f27347b1)
 
-![Captura de pantalla 2023-05-17 122457](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/359814c3-cf8c-4a42-8095-7f297b71c302)
-
-![Captura de pantalla 2023-05-17 122526](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/227832b9-3889-4bae-bcd5-26da714fd698)
-
-
 
 [****MENÚ OPCIÓN 4:****]((https://github.com/aigora/twQ103_2223-aguas_sucias/wiki.git))
 
@@ -79,14 +76,24 @@ Así sucesivamente hasta introducir un número correcto entre el 1 y el 5:
  En el caso del ph dependiendo del decimal, te redondea y te dibuja el número de asteriscos correspondiente (por ejemplo si el ph fuera 7.5, te dibujaría 8 asteriscos).
 En el caso de la conductividad, al ser valores muy grandes, divide cada valor entre 3 a medio de aproximación para que se pueda ver en pantalla. 
 
-![Captura de pantalla 2023-05-15 212554](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/228cbfa5-b3a1-4a6c-bf90-0796dbdc15c8)
+![Captura de pantalla 2023-05-15 212554](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/0fbe90eb-fe1d-4e67-a9bc-c29a769883f3)
+
+
 
 >> Aquí se puede ver un ejemplo:
 
-![Captura de pantalla 2023-05-15 212635](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/5fc06dc6-8691-4b9e-953e-000dc8b973de)
-
+![Captura de pantalla 2023-05-21 001937](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/b5327812-2ba2-4698-9b6c-2a8fc7802bc8)
 
 [****MENÚ OPCIÓN 5:****]((https://github.com/aigora/twQ103_2223-aguas_sucias/wiki.git))
+
+>> La opción 5 utiliza dos funciones. La primera de ellas abre el fichero 202202_Quintana.csv.txt, lee los datos y los copia en un fichero nuevo que crea y se llama: fusion.txt. La segunda función lee los ficheros de Quintana con los 12 meses del año y los copia en fusion.txt y sale del programa. Para usar los datos de todo un año de Quintana vuelves a abrir el programa e ingresas el fichero de fusion.txt.
+ 
+![Captura de pantalla 2023-05-21 000844](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/5ecb7e87-d955-44c2-92f2-45d0f9adb4ee)
+![Captura de pantalla 2023-05-21 000910](https://github.com/aigora/twQ103_2223-aguas_sucias/assets/130643681/a56241e5-1bf3-470c-b964-866915666c87)
+
+
+
+[****MENÚ OPCIÓN 6:****]((https://github.com/aigora/twQ103_2223-aguas_sucias/wiki.git))
 
 >> Esta última opción nos sirve para salir del programa.
 
